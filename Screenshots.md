@@ -21,3 +21,9 @@
 * CPU-X on Linux Mint 16 i386 (under VirtualBox), GTK 3.8 (X11):
 
 ![CPU-X on Linux Mint 16 i386 (under VirtualBox), GTK 3.8 (X11)](http://i.imgur.com/T99pFY1.png)
+
+
+
+* CPU-X on ArchLinux x86_64 (under VirtualBox), NCurses 5.9 (terminal):
+
+![CPU-X on ArchLinux x86_64 (under VirtualBox), NCurses 5.9 (terminal)](http://i.imgur.com/1ZQ2VkN.png)
