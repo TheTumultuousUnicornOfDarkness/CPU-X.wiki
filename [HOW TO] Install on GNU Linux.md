@@ -1,6 +1,6 @@
 If you want to install **CPU-X** on **GNU/Linux**, you need to have **GTK3+**, **NCurses** or both.
 
-First, you can download and install [http://libcpuid.sourceforge.net/](Libcpuid):
+First, you can download and install [Libcpuid](http://libcpuid.sourceforge.net):
 ```
 $ git clone https://github.com/anrieff/libcpuid
 $ cd libcpuid
