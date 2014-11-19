@@ -16,8 +16,8 @@
 
 * CPU-X on Linux Mint 17 i686 (under VirtualBox), GTK 3.10 (X11):
 
-[CPU-X on Linux Mint 17 i686 (under VirtualBox), GTK 3.10 (X11)](http://i.imgur.com/YGxRdIO.png)
+![CPU-X on Linux Mint 17 i686 (under VirtualBox), GTK 3.10 (X11)](http://i.imgur.com/YGxRdIO.png)
 
 
 * CPU-X on FreeBSD 10.0 i386 (under VirtualBox), NCurses 5.9:
-[CPU-X on FreeBSD 10.0 i386 (under VirtualBox), NCurses 5.9](http://i.imgur.com/CCBkXAv.png) 
+![CPU-X on FreeBSD 10.0 i386 (under VirtualBox), NCurses 5.9](http://i.imgur.com/CCBkXAv.png) 
