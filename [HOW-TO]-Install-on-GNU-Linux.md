@@ -1,4 +1,4 @@
-If you want to install **CPU-X** on **GNU/Linux**, you need to have **GTK3+**, **NCurses** or both.
+If you want to install **CPU-X** on **GNU/Linux**, you need to have **GTK3+**, **NCurses** or both. **Procps-ng** is needed too.
 
 First, you can download and install [Libcpuid](http://libcpuid.sourceforge.net):
 ```
@@ -19,5 +19,3 @@ $ cmake -DCMAKE_BUILD_TYPE=Release ..
 $ make -j`nproc`
 # make install
 ```
-
-If **libdmi-cpux.so** failed to be loaded, set **LD_LIBRARY_PATH** correctly. By default, use `LD_LIBRARY_PATH/usr/local/lib`.
