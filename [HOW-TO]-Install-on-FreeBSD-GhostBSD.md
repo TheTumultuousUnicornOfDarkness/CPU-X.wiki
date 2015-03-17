@@ -1,10 +1,10 @@
-If you want to install **CPU-X** on **FreeBSD**, you need to have **GTK3+**, **NCurses** or both.
+If you want to install **CPU-X** on **FreeBSD**/**GhostBSD**, you need to have **GTK3+**, **NCurses** or both.
 
 First, you can install some packages if there are not installed:
 ```
 # pkg install git pkgconf libtool automake cmake ncurses libstatgrab 
 ```
-If you want to use GTK3+ GUI, install this package too:
+If you want to use GTK3+ GUI (normally GTK3+ is already installed in **GhostBSD**), install this package too:
 ```
 # pkg install gtk3
 ```
