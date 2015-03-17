@@ -20,6 +20,15 @@ $ ./configure
 $ make (or if you want to use all CPU cores, make -j`sysctl -a | egrep -i 'hw.ncpu' | awk '{ print $2}'` )
 $ sudo make install
 ```
+Download and install [Libstatgrab](http://www.i-scream.org/libstatgrab/):
+```
+$ git clone https://github.com/i-scream/libstatgrab.git
+$ cd libstatgrab
+$ autoreconf --install
+$ ./configure
+$ make (or if you want to use all CPU cores, make -j`sysctl -a | egrep -i 'hw.ncpu' | awk '{ print $2}'` )
+$ sudo make install
+```
 
 And it's ready to build CPU-X:
 ```
