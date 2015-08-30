@@ -1,7 +1,7 @@
 # Older versions of CPU-X
-* [Version 2.0](#Version 2.0)
-* [Version 1.2](#Version 1.2)
-* [Version 1.0](#Version 1.0)
+* [Version 2.0](#Version-20)
+* [Version 1.2](#Version-12)
+* [Version 1.0](#Version-10)
 
 ***
 ***
