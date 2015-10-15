@@ -1,6 +1,6 @@
-If you want to install **CPU-X** on **GNU/Linux**, you need to have **GTK3+**, **NCurses** or both. **Procps-ng** is needed too.
+If you want to install **CPU-X** on **GNU/Linux**, you need to install these [**dependencies**](https://github.com/X0rg/CPU-X#dependencies) before continuing.
 
-First, you can download and install [Libcpuid](http://libcpuid.sourceforge.net):
+[Libcpuid](http://libcpuid.sourceforge.net) is not officially available in a lot of distributions. This is steps to do to install it manually:
 ```
 $ git clone https://github.com/anrieff/libcpuid
 $ cd libcpuid
