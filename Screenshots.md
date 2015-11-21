@@ -1,7 +1,14 @@
 # Screenshots taken from CPU-X
-* CPU-X on ArchLinux x86_64, GTK 3.16:
 
-![](http://i.imgur.com/oCqilgK.png)
+* CPU-X on ArchLinux x86_64, GTK 3.18:
+
+![](http://i.imgur.com/J6d04TP.png)
+
+***
+
+* CPU-X on Fedora 23 i686 (under VirtualBox), GTK 3.18:
+
+![](http://i.imgur.com/kIdOGAx.png)
 
 ***
 
@@ -23,14 +30,14 @@
 
 ***
 
-* CPU-X on ArchLinux x86_64, GTK 3.16:
+* CPU-X on ArchLinux x86_64, GTK 3.18:
 
-![](http://i.imgur.com/Xi1gJtu.png)
+![](http://i.imgur.com/cAmyFeF.png)
 
 ***
 
 * CPU-X on GhostBSD 10.1 i386 (under VirtualBox), NCurses 5.9:
-![](http://i.imgur.com/Hvlmod5.png) 
+![](http://i.imgur.com/uuYaBAg.png) 
 
 ***
 ***
