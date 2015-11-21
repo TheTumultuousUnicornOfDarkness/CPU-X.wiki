@@ -1,7 +1,28 @@
 # Older versions of CPU-X
+* [Version 2.1](#version-21)
 * [Version 2.0](#version-20)
 * [Version 1.2](#version-12)
 * [Version 1.0](#version-10)
+
+***
+***
+
+### Version 2.1
+
+* CPU-X on ArchLinux x86_64, GTK 3.16:
+
+![CPU-X on ArchLinux x86_64, GTK 3.16](http://i.imgur.com/oCqilgK.png)
+
+***
+
+* CPU-X on ArchLinux x86_64, GTK 3.16:
+
+![CPU-X on ArchLinux x86_64, GTK 3.16](http://i.imgur.com/Xi1gJtu.png)
+
+***
+
+* CPU-X on GhostBSD 10.1 i386 (under VirtualBox), NCurses 5.9:
+![CPU-X on GhostBSD 10.1 i386 (under VirtualBox), NCurses 5.9](http://i.imgur.com/Hvlmod5.png) 
 
 ***
 ***
