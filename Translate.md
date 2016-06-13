@@ -9,8 +9,8 @@ You can translate CPU-X by using [Transifex](https://www.transifex.com/home/). I
 * Twitter  
 ...or just open a new account on Transifex.
 
-After be logged, you can go on [dashboard](https://www.transifex.com/cpu-x/cpu-x/dashboard/), then click on **Join Team**, and select destination language. Press **Join**.
+After be logged, you can go on [dashboard](https://www.transifex.com/xorg/cpu-x/dashboard/), then click on **Join Team**, and select destination language. Press **Join**.
 
-When your request has been accepted, you can start translation [here](https://www.transifex.com/cpu-x/cpu-x/translate/). Choose your language, select **All resources**, and enjoy! :)
+When your request has been accepted, you can start translation [here](https://www.transifex.com/xorg/cpu-x/translate/). Choose your language, select **All resources**, and enjoy! :)
 
 Thank for translating CPU-X!
