@@ -1,8 +1,8 @@
 # Screenshots taken from CPU-X
 
-* CPU-X on ArchLinux x86_64, GTK 3.18:
+* CPU-X on ArchLinux x86_64, GTK 3.20:
 
-![](http://i.imgur.com/J6d04TP.png)
+![](http://i.imgur.com/OhaspXM.png)
 
 ***
 
