@@ -1,4 +1,5 @@
 # Older versions of CPU-X
+* [Version 2.2](#version-22)
 * [Version 2.1](#version-21)
 * [Version 2.0](#version-20)
 * [Version 1.2](#version-12)
@@ -6,6 +7,12 @@
 
 ***
 ***
+
+### Version 2.2
+
+* CPU-X on ArchLinux x86_64, GTK 3.18:
+
+![](http://i.imgur.com/J6d04TP.png)
 
 ### Version 2.1
 
