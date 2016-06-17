@@ -12,3 +12,4 @@
 
 ### Get involved
 * [[ Translate ]]
+* [[ Translate (old way) ]]
