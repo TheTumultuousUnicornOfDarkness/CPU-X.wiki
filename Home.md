@@ -1,5 +1,7 @@
 ## Welcome to the CPU-X wiki!
 
+***
+
 ### You want to take a look?
 * [[ Screenshots ]]
 * [[ Screenshots (previous versions) ]]
