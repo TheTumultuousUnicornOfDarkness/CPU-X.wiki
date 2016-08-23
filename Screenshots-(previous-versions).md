@@ -14,11 +14,32 @@
 
 ![](http://i.imgur.com/J6d04TP.png)
 
+***
+
+* CPU-X on Fedora 23 i686 (under VirtualBox), GTK 3.18:
+
+![](http://i.imgur.com/kIdOGAx.png)
+
+***
+***
+
 ### Version 2.1
 
 * CPU-X on ArchLinux x86_64, GTK 3.16:
 
 ![CPU-X on ArchLinux x86_64, GTK 3.16](http://i.imgur.com/oCqilgK.png)
+
+***
+
+* CPU-X on LinuxMint 17.2 (under VirtualBox), GTK 3.10:
+
+![CPU-X on LinuxMint 17.2 (under VirtualBox), GTK 3.10](http://i.imgur.com/JyQRXr0.png)
+
+***
+
+* CPU-X on Fedora 21 i686 (under VirtualBox), GTK 3.16:
+
+![CPU-X on Fedora 21 i686 (under VirtualBox), GTK 3.16](http://i.imgur.com/1UXI6hg.png)
 
 ***
 
@@ -29,6 +50,7 @@
 ***
 
 * CPU-X on GhostBSD 10.1 i386 (under VirtualBox), NCurses 5.9:
+
 ![CPU-X on GhostBSD 10.1 i386 (under VirtualBox), NCurses 5.9](http://i.imgur.com/Hvlmod5.png) 
 
 ***
@@ -67,6 +89,7 @@
 ***
 
 * CPU-X on FreeBSD 10.0 i386 (under VirtualBox), NCurses 5.9:
+
 ![CPU-X on FreeBSD 10.0 i386 (under VirtualBox), NCurses 5.9](http://i.imgur.com/CCBkXAv.png) 
 
 ***
