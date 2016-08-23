@@ -21,6 +21,12 @@
 ![](http://i.imgur.com/kIdOGAx.png)
 
 ***
+
+* CPU-X on GhostBSD 10.1 i386 (under VirtualBox), NCurses 5.9:
+
+![](http://i.imgur.com/uuYaBAg.png) 
+
+***
 ***
 
 ### Version 2.1
