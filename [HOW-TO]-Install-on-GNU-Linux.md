@@ -1,4 +1,5 @@
-If you want to install **CPU-X** on **GNU/Linux**, you need to install these [**dependencies**](https://github.com/X0rg/CPU-X#dependencies) before continuing.
+If you want to install **CPU-X** on **GNU/Linux**, you need to install these [**dependencies**](https://github.com/X0rg/CPU-X#dependencies) before continuing.  
+Don't forget to install appropriate **-dev** or **-devel** packages.
 
 [Libcpuid](http://libcpuid.sourceforge.net) is not officially available in a lot of distributions. This is steps to do to install it manually:
 ```
