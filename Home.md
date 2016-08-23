@@ -9,6 +9,7 @@
 ### ...or to install CPU-X on your system?
 * [[ GNU Linux Packages ]]
 * [[ Manual build ]]
+* [[ Modular components ]]
 
 ### Get involved
 * [[ Translate ]]
