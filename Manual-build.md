@@ -1,4 +1,4 @@
-## Instructions to build CPU-X manually
+## Instructions to manually build CPU-X
 
 See following pages:
 * [[ [HOW TO] Install on GNU Linux ]]
