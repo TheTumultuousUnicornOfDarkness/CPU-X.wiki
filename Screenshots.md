@@ -2,13 +2,13 @@
 
 * CPU-X on ArchLinux x86_64, GTK 3.20:
 
-![](http://i.imgur.com/OhaspXM.png)
+![](http://i.imgur.com/wiTeej3.png)
 
 ***
 
 * CPU-X on openSUSE 42.1 x86_64 (under VirtualBox), GTK 3.16:
 
-![](http://i.imgur.com/FQVTxcT.png)
+![](http://i.imgur.com/MlQt2vM.png)
 
 ***
 
@@ -18,9 +18,9 @@
 
 ***
 
-* CPU-X on ArchLinux x86_64, GTK 3.16:
+* CPU-X on ArchLinux x86_64, GTK 3.20:
 
-![](http://i.imgur.com/C52N8XV.png)
+![](http://i.imgur.com/LthbUOy.png)
 
 ***
 
