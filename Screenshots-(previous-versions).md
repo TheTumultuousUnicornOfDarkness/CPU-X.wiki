@@ -1,4 +1,5 @@
 # Older versions of CPU-X
+* [Version 3.0](#version-30)
 * [Version 2.2](#version-22)
 * [Version 2.1](#version-21)
 * [Version 2.0](#version-20)
@@ -7,6 +8,23 @@
 
 ***
 ***
+
+### Version 3.0
+
+* CPU-X on ArchLinux x86_64, GTK 3.20:
+
+![](http://i.imgur.com/OhaspXM.png)
+
+***
+
+* CPU-X on openSUSE 42.1 x86_64 (under VirtualBox), GTK 3.16:
+
+![](http://i.imgur.com/FQVTxcT.png)
+
+
+***
+***
+
 
 ### Version 2.2
 
@@ -40,6 +58,12 @@
 * CPU-X on LinuxMint 17.2 (under VirtualBox), GTK 3.10:
 
 ![CPU-X on LinuxMint 17.2 (under VirtualBox), GTK 3.10](http://i.imgur.com/JyQRXr0.png)
+
+***
+
+* CPU-X on ArchLinux x86_64, GTK 3.16:
+
+![](http://i.imgur.com/C52N8XV.png)
 
 ***
 
