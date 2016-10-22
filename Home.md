@@ -14,3 +14,6 @@
 ### Get involved
 * [[ Translate ]]
 * [[ Translate (old way) ]]
+
+### Other pages
+* [[ Release stats ]]
