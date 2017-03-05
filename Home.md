@@ -17,4 +17,5 @@
 * [[ Translate (old way) ]]
 
 ### Other pages
+* [[ FAQ ]]
 * [[ Release stats ]]
