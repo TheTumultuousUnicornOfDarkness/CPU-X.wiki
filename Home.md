@@ -12,6 +12,7 @@
 * [[ Modular components ]]
 
 ### Get involved
+* [[ How to format a bug report ]]
 * [[ Translate ]]
 * [[ Translate (old way) ]]
 
