@@ -3,6 +3,7 @@
 * [A label is empty](#a-label-is-empty)
 * [High CPU usage](#high-cpu-usage)
 * [Forbid check for new version](#forbid-check-for-new-version)
+* [Fallback mode](#fallback-mode)
 
 ***
 
@@ -29,3 +30,9 @@
 ## Forbid check for new version
 * At build time: add `-DWITH_LIBCURL=0` on CMake invocation.
 * At runtime: set `CPUX_NETWORK=0` environment variable.
+
+***
+
+## Fallback mode
+* The term "fallback mode" is used for alternative functions, e.g. when a function cannot gather a data, another function (called "fallback") is used to retry to gather this data.
+* Some of these fallback functions avoid empty labels if CPU-X is run as regular user, but a fallback function can fail too.
