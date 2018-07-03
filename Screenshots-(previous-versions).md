@@ -1,10 +1,21 @@
 # Older versions of CPU-X
+* [Version 3.1](#version-31)
 * [Version 3.0](#version-30)
 * [Version 2.2](#version-22)
 * [Version 2.1](#version-21)
 * [Version 2.0](#version-20)
 * [Version 1.2](#version-12)
 * [Version 1.0](#version-10)
+
+***
+***
+
+### Version 3.1
+
+* CPU-X on ArchLinux x86_64, GTK 3.20:
+
+![](http://i.imgur.com/wiTeej3.png)
+
 
 ***
 ***
