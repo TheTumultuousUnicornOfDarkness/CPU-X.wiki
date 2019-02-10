@@ -11,10 +11,6 @@
 * [[ Manual build ]]
 * [[ Modular components ]]
 
-### Get involved
-* [[ Translate ]]
-* [[ Translate (old way) ]]
-
 ### Other pages
 * [[ FAQ ]]
 * [[ Release stats ]]
