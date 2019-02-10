@@ -1,3 +1,7 @@
+**DISCONTINUITED: [[End of portable version]]**
+
+***
+
 If you want to build CPU-X as a portable binary, do:
 ```
 mkdir pbuild && cd pbuild
