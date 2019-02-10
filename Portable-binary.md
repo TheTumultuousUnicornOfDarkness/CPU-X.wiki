@@ -1,4 +1,4 @@
-**DISCONTINUITED: [[End of portable version]]**
+**DISCONTINUED: [[End of portable version]]**
 
 ***
 
