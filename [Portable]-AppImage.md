@@ -24,4 +24,10 @@ If no authentication agent is available on your system, `pkexec` will fail
 Two solutions:
 1. start AppImage as root  
 or
-2. start an authentication agent (exemple: https://wiki.archlinux.org/index.php/Polkit#Installation)
+2. start an authentication agent (example: https://wiki.archlinux.org/index.php/Polkit#Installation)
+
+## Debug
+
+The AppRun launcher inside AppImage accepts some environment variables.
+- `CPUX_APPIMAGE_DEBUG`: set this variable to print all executed commands
+- `CPUX_APPIMAGE_GDB`: set this variable to start CPU-X in GDB (GDB must be installed on host); note that debug symbols are embedded in continuous build
