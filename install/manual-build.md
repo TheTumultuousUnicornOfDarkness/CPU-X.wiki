@@ -1,0 +1,83 @@
+# Instructions to manually build CPU-X
+
+* [Install dependencies](#install-dependencies)
+* [CMake build options](#cmake-build-options)
+* [Build and install CPU-X](#build-and-install-cpu-x)
+
+***
+
+## Install dependencies
+
+### On GNU/Linux
+
+If you want to install **CPU-X** on **GNU/Linux**, you need to install these [**dependencies**](https://github.com/X0rg/CPU-X#dependencies) before continuing.  
+Don't forget to install appropriate **-dev** or **-devel** packages.
+
+### On FreeBSD
+
+If you want to install **CPU-X** on **FreeBSD**/**GhostBSD**, you need to have **GTK3+**, **NCurses** or both.
+
+First, you can install some packages if there are not installed:
+```shell
+# pkg install git pkgconf libtool automake cmake ncurses libstatgrab 
+```
+If you want to use GTK3+ GUI (normally GTK3+ is already installed in **GhostBSD**), install this package too:
+```shell
+# pkg install gtk3
+```
+
+### LibCPUID
+
+[Libcpuid](http://libcpuid.sourceforge.net) is not officially available in a lot of distributions. This is steps to do to install it manually:
+```shell
+$ git clone https://github.com/anrieff/libcpuid
+$ cd libcpuid
+$ libtoolize
+$ autoreconf --install
+$ ./configure
+$ make -j`nproc`
+# make install
+```
+
+Note: on *BSD systems, you need to do a wordaround for pkgconfig:
+```shell
+# ln -s /usr/local/lib/pkgconfig/libcpuid.pc /usr/local/libdata/pkgconfig/
+```
+
+***
+
+## CMake build options
+
+CPU-X is a modular software, you can disable some functionalities, as you wish.  
+
+You can disable components **before** build by passing argument `-D<var>=0` to CMake. A list of variables with description can be obtained with `cmake -LH` command.
+
+List of these variables:
+* `-DWITH_GTK=0` will disable support of GUI in GTK3+  
+* `-DWITH_NCURSES=0` will disable support of TUI in NCurses  
+* `-DWITH_GETTEXT=0` will disable support for internationalization
+* `-DWITH_LIBCPUID=0` will avoid calls to Libcpuid (not recommended)  
+* `-DWITH_LIBPCI=0` will avoid calls to Libpci (not recommended)  
+* `-DWITH_LIBPROCPS=0` will avoid calls to Libprocps (not recommended)  
+* `-DWITH_LIBSTATGRAB=0` will avoid calls to Libstatgrab (not recommended)  
+* `-DWITH_DMIDECODE=0` will not compile built-in [Dmidecode](http://www.nongnu.org/dmidecode/) (not recommended)  
+* `-DWITH_BANDWIDTH=0` will not compile built-in [Bandwidth](https://zsmith.co/bandwidth.html) (not recommended)  
+* `-DFORCE_LIBSTATGRAB=1` will force to link with Libstatgrab instead of Libprocps
+
+Example:
+```shell
+$ cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DWITH_NCURSES=0
+```
+
+***
+
+## Build and install CPU-X
+
+When all prerequisites are satisfied, you can download and install CPU-X:
+```shell
+$ git clone https://github.com/X0rg/CPU-X.git
+$ mkdir CPU-X/build && cd $_
+$ cmake -DCMAKE_BUILD_TYPE=Release ..
+$ make -j`nproc`
+# make install
+```
