@@ -1,4 +1,4 @@
-![Logo](https://github.com/X0rg/CPU-X/blob/master/data/icons/CPU-X_384x384.png?raw=true)
+[![Logo](https://github.com/X0rg/CPU-X/blob/master/data/icons/CPU-X_384x384.png?raw=true)](https://github.com/X0rg/CPU-X/wiki)
 
 * Gallery
   * [Screenshots](screenshots)
