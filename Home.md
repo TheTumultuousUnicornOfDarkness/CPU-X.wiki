@@ -16,3 +16,4 @@
 
 ## Other pages
 * [Release stats](release-stats)
+* [Announcements](announcements)

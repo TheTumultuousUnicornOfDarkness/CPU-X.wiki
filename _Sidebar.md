@@ -1,1 +1,14 @@
 ![Logo](https://github.com/X0rg/CPU-X/blob/master/data/icons/CPU-X_384x384.png?raw=true)
+
+* Gallery
+  * [Screenshots](screenshots)
+  * [Screenshots (previous versions)](screenshots-(previous-versions))
+* Get and install CPU-X
+  * [Manual build](manual-build)
+  * [AppImage](appimage)
+* Useful pages
+  * [Troubleshooting](troubleshooting)
+  * [Tips and tricks](tips-and-tricks)
+* Other pages
+  * [Release stats](release-stats)
+  * [Announcements](announcements)
