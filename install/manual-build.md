@@ -59,6 +59,7 @@ List of these variables:
 * `-DWITH_LIBCPUID=0` will avoid calls to Libcpuid (not recommended)  
 * `-DWITH_LIBPCI=0` will avoid calls to Libpci (not recommended)  
 * `-DWITH_LIBPROCPS=0` will avoid calls to Libprocps (not recommended)  
+* `-DWITH_LIBGLFW=0` will avoid calls to Libglfw (`UMD Version` label in Graphics tab)  
 * `-DWITH_LIBSTATGRAB=0` will avoid calls to Libstatgrab (not recommended)  
 * `-DWITH_DMIDECODE=0` will not compile built-in [Dmidecode](http://www.nongnu.org/dmidecode/) (not recommended)  
 * `-DWITH_BANDWIDTH=0` will not compile built-in [Bandwidth](https://zsmith.co/bandwidth.html) (not recommended)  
