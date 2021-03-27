@@ -14,6 +14,9 @@
 * [Troubleshooting](troubleshooting)
 * [Tips and tricks](tips-and-tricks)
 
+## Developers zone
+* [CMake](cmake)
+
 ## Other pages
 * [Release stats](release-stats)
 * [Announcements](announcements)
