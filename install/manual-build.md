@@ -76,9 +76,9 @@ $ cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DWITH_NCURSES
 
 When all prerequisites are satisfied, you can download and install CPU-X:
 ```shell
-$ git clone https://github.com/X0rg/CPU-X.git
+$ git clone https://github.com/X0rg/CPU-X.git CPU-X && cd $_
 $ mkdir CPU-X/build && cd $_
-$ cmake -DCMAKE_BUILD_TYPE=Release ..
-$ make -j`nproc`
-# make install
+$ cmake -B build -DCMAKE_BUILD_TYPE=Release ..
+$ cmake --build build
+# cmake --install build
 ```
