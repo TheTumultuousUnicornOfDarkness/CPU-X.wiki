@@ -10,6 +10,7 @@ As you can see, I slowed down the development of this software:
 - 4 releases in 2018
 - 1 release in 2019
 - 2 releases in 2020
+- 2 releases in 2021
 
 To bo honest, I lost interest in developing this software, and I do not plan to make major changes in the future.  
 It bores me to develop new features, and I do not want to keep doing it anymore.  
