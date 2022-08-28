@@ -11,6 +11,7 @@
   * [Tips and tricks](tips-and-tricks)
 * Developers zone
   * [CMake](cmake)
+  * [Release a version](release-a-version)
 * Other pages
   * [Release stats](release-stats)
   * [Announcements](announcements)
