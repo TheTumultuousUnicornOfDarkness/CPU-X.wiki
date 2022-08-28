@@ -31,9 +31,10 @@
 
 ***
 
-* CPU-X on ArchLinux x86_64, GTK 3.18:
+* CPU-X on ArchLinux x86_64, GTK 3.24 with Adwaita theme:
 
-![](http://i.imgur.com/cAmyFeF.png)
+![](https://user-images.githubusercontent.com/2873785/187079574-17df63d2-5dc7-48cb-a7c0-1513facb46f0.png)
+
 
 ***
 
