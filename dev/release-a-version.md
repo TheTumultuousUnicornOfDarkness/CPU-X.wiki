@@ -1,0 +1,61 @@
+# Release a version
+
+This page describes how to release a new version of CPU-X.  
+
+CPU-X versioning is following [Semantic Versioning Specification (SemVer)](https://semver.org/). There is not really an API (excepted a command line interface), so **MAJOR** is bumped only if there are big changes.
+
+Assuming a bump from vX.X.X to vX.X.Y, do following steps:
+1. Open the `CMakeLists.txt` at the root directory, then update `VERSION` in `project()`:
+```cmake
+project(cpu-x
+	VERSION "X.X.Y"
+	LANGUAGES C
+)
+```
+
+2. Update `ChangeLog.md` by adding a new section:
+```
+---
+
+## [vX.X.Y] - 20XX-XX-XX
+
+### Added
+
+- 
+
+### Changed
+
+- 
+
+### Deprecated
+
+- 
+
+### Removed
+
+- 
+
+### Fixed
+
+- 
+
+### Security
+
+-
+```
+Then, fill these sections. You can list all commits since last version by using a command like that:
+```sh
+git switch master
+git log --graph --decorate --oneline --color --first-parent master vX.X.X..master | grep -v "Translated using Weblate" | less
+```
+Refer to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) for **Types of changes**. Once done, remove empty sections.
+
+3. Commit and push changes:
+```sh
+git commit -am "Release version X.X.Y"
+git tag vX.X.Y
+git push --atomic origin master vX.X.Y
+```
+
+4. Wait until [AppImage Release](https://github.com/X0rg/CPU-X/actions/workflows/appimage_release.yml) workflow exit with success. Then, go to [Releases](https://github.com/X0rg/CPU-X/releases) and edit the **Draft**.  
+Fill release notes and publish the release.

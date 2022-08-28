@@ -16,6 +16,7 @@
 
 ## Developers zone
 * [CMake](cmake)
+* [Release a version](release-a-version)
 
 ## Other pages
 * [Release stats](release-stats)
