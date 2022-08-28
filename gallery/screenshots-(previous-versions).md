@@ -65,6 +65,10 @@
 
 ![](http://i.imgur.com/uuYaBAg.png) 
 
+* CPU-X on ArchLinux x86_64, GTK 3.18:
+
+![](http://i.imgur.com/cAmyFeF.png)
+
 ***
 ***
 
