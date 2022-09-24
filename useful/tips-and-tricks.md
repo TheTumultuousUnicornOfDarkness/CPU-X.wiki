@@ -2,6 +2,7 @@
 
 * [Fallback mode](#fallback-mode)
 * [Start daemon without asking password](#start-daemon-without-asking-password)
+* [Change default key mapping for NCurses mode](#change-default-key-mapping-for-ncurses-mode)
 
 ***
 
@@ -25,3 +26,8 @@ polkit.addRule(function(action, subject) {
 ```
 
 You can find your groups with the `groups` command.
+
+## Change default key mapping for NCurses mode
+
+Key mapping can be changed by using the `--keymap` argument on command line.
+To make it permanent, set the `CPUX_ARGS` environment variable in your shell profile (e.g. `CPUX_ARGS="--keymap=vim"`).
