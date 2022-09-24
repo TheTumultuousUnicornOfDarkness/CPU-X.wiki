@@ -29,5 +29,5 @@ You can find your groups with the `groups` command.
 
 ## Change default key mapping for NCurses mode
 
-Key mapping can be changed by using the `--keymap` argument on command line.
+Key mapping can be changed by using the `--keymap` argument on command line.  
 To make it permanent, set the `CPUX_ARGS` environment variable in your shell profile (e.g. `CPUX_ARGS="--keymap=vim"`).
