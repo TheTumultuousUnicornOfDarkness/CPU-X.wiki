@@ -81,3 +81,12 @@ $ cmake -B build -DCMAKE_BUILD_TYPE=Release
 $ cmake --build build
 # cmake --install build
 ```
+
+## Test CPU-X
+
+To run tests, first install [required dependencies](https://github.com/X0rg/CPU-X#test-dependencies).
+Then, in the source directory, invoke the `test` target. Example:
+```shell
+$ cmake -B build -DCMAKE_BUILD_TYPE=Debug # add '-GNinja' if you want to use Ninja build system
+$ make -C build test # or 'ninja -C build test' if you use Ninja
+```
