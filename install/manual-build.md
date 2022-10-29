@@ -28,7 +28,7 @@ If you want to use GTK3+ GUI (normally GTK3+ is already installed in **GhostBSD*
 
 ### LibCPUID
 
-[Libcpuid](http://libcpuid.sourceforge.net) is not officially available in a lot of distributions. This is steps to do to install it manually:
+[Libcpuid](http://libcpuid.sourceforge.net) is available in some repositories, be can be out-of-the-date. This is steps to do to install it manually:
 ```shell
 $ git clone https://github.com/anrieff/libcpuid
 $ cd libcpuid
