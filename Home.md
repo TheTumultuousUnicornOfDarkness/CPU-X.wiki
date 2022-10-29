@@ -15,6 +15,7 @@
 * [Tips and tricks](tips-and-tricks)
 
 ## Developers zone
+* [Contribute](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/CONTRIBUTING.md)
 * [CMake](cmake)
 * [Release a version](release-a-version)
 
