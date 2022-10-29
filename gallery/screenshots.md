@@ -2,8 +2,8 @@
 
 * CPU-X on ArchLinux x86_64, GTK 3.24 with Adwaita theme:
 
-![](https://raw.githubusercontent.com/wiki/X0rg/CPU-X/gallery/screenshots/v4.0.0_CPU_light.png)
-![](https://raw.githubusercontent.com/wiki/X0rg/CPU-X/gallery/screenshots/v4.0.0_CPU_dark.png)
+![](https://raw.githubusercontent.com/wiki/TheTumultuousUnicornOfDarkness/CPU-X/gallery/screenshots/v4.0.0_CPU_light.png)
+![](https://raw.githubusercontent.com/wiki/TheTumultuousUnicornOfDarkness/CPU-X/gallery/screenshots/v4.0.0_CPU_dark.png)
 
 ***
 

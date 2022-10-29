@@ -2,7 +2,7 @@
 
 Hello dear Community,
 
-I (i.e. [Xorg](https://github.com/X0rg)) want to be transparent with you, what made this announcement.
+I (i.e. [The Tumultuous Unicorn Of Darkness ](https://github.com/TheTumultuousUnicornOfDarkness)) want to be transparent with you, what made this announcement.
 
 I started to develop CPU-X back in April 2014, meaning 6~7 years ago (some months before the first official release).  
 As you can see, I slowed down the development of this software:
@@ -22,9 +22,9 @@ I learned a lot of things during all these years, and it was a very stimulating 
 In my point of view, it is a pain to develop a graphical application with C language, although I like this programming language.  
 And about GUI, I do not plan to port this software to GTK 4: GTK 3 looks stable now (what a burden in the past...), and I tell myself "*if it ain’t broke, don’t fix it*".
 
-Anyway, contributors are still welcome. Read the [CONTRIBUTING.md](https://github.com/X0rg/CPU-X/blob/master/CONTRIBUTING.md) file if you want to be involved. I will try to answer questions if any.
+Anyway, contributors are still welcome. Read the [CONTRIBUTING.md](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/CONTRIBUTING.md) file if you want to be involved. I will try to answer questions if any.
 
 Thanks to all contributors for your awesome work on this project.
 
 Sincerely yours,  
-Xorg
+The Tumultuous Unicorn Of Darkness

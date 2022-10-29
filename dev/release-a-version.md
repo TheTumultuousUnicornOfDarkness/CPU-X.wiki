@@ -57,5 +57,5 @@ git tag vX.X.Y
 git push --atomic origin master vX.X.Y
 ```
 
-4. Wait until [AppImage Release](https://github.com/X0rg/CPU-X/actions/workflows/appimage_release.yml) workflow exit with success. Then, go to [Releases](https://github.com/X0rg/CPU-X/releases) and edit the **Draft**.  
+4. Wait until [AppImage Release](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/actions/workflows/appimage_release.yml) workflow exit with success. Then, go to [Releases](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/releases) and edit the **Draft**.  
 Fill release notes and publish the release.

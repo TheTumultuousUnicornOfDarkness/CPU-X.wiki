@@ -9,7 +9,7 @@
 
 ## CPU-X won't start
 * First of all, check binary permissions (do a `chmod 755` if they are wrong).
-* If this doesn't solve the problem, run CPU-X with `--verbose` argument, and read produced output in terminal. If you are confronted to a bug, please [open a new issue](https://github.com/X0rg/CPU-X/issues/new/choose).
+* If this doesn't solve the problem, run CPU-X with `--verbose` argument, and read produced output in terminal. If you are confronted to a bug, please [open a new issue](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/issues/new/choose).
 
 ***
 

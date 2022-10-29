@@ -15,4 +15,4 @@ I stopped to maintain packages for:
 Please use packages provided by your distribution.
 
 Sincerely yours,  
-Xorg
+The Tumultuous Unicorn Of Darkness

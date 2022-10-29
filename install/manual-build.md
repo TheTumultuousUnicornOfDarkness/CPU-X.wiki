@@ -10,7 +10,7 @@
 
 ### On GNU/Linux
 
-If you want to install **CPU-X** on **GNU/Linux**, you need to install these [**dependencies**](https://github.com/X0rg/CPU-X#dependencies) before continuing.  
+If you want to install **CPU-X** on **GNU/Linux**, you need to install these [**dependencies**](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X#dependencies) before continuing.  
 Don't forget to install appropriate **-dev** or **-devel** packages.
 
 ### On FreeBSD
@@ -76,7 +76,7 @@ $ cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DWITH_NCURSES
 
 When all prerequisites are satisfied, you can download and install CPU-X:
 ```shell
-$ git clone https://github.com/X0rg/CPU-X.git CPU-X && cd $_
+$ git clone https://github.com/TheTumultuousUnicornOfDarkness/CPU-X.git CPU-X && cd $_
 $ cmake -B build -DCMAKE_BUILD_TYPE=Release
 $ cmake --build build
 # cmake --install build
@@ -84,7 +84,7 @@ $ cmake --build build
 
 ## Test CPU-X
 
-To run tests, first install [required dependencies](https://github.com/X0rg/CPU-X#test-dependencies).
+To run tests, first install [required dependencies](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X#test-dependencies).
 Then, in the source directory, invoke the `test` target. Example:
 ```shell
 $ cmake -B build -DCMAKE_BUILD_TYPE=Debug # add '-GNinja' if you want to use Ninja build system
