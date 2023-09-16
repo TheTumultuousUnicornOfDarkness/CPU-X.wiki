@@ -9,7 +9,7 @@ Assuming a bump from vX.X.X to vX.X.Y, do following steps:
 ```cmake
 project(cpu-x
 	VERSION "X.X.Y"
-	LANGUAGES C
+	LANGUAGES C CXX
 )
 ```
 
