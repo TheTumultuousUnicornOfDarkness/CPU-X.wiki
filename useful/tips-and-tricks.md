@@ -19,7 +19,7 @@ You can create a Polkit authorization rule for a given user or a group.
 For instance, to allow members of `wheel` group to start daemon without entering password, create a file like `/etc/polkit-1/rules.d/00-early-checks.rules` and add:
 ```js
 polkit.addRule(function(action, subject) {
-    if (action.id == "org.cpu-x-daemon" && subject.isInGroup("wheel")) {
+    if (action.id == "com.github.thetumultuousunicornofdarkness.cpu-x-daemon" && subject.isInGroup("wheel")) {
         return polkit.Result.YES;
     }
 });
