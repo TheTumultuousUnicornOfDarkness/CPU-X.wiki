@@ -23,7 +23,7 @@ First, you can install some packages if there are not installed:
 ```
 If you want to use GTK3+ GUI (normally GTK3+ is already installed in **GhostBSD**), install this package too:
 ```shell
-# pkg install gtk3
+# pkg install gtkmm30
 ```
 
 ### LibCPUID
