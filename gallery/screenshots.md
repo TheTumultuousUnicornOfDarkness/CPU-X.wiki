@@ -2,8 +2,8 @@
 
 * CPU-X on ArchLinux x86_64, GTK 3.24 with Adwaita theme:
 
-![](screenshots/v5.0.1_CPU_light.png)
-![](screenshots/v5.0.1_CPU_dark.png)
+![](https://raw.githubusercontent.com/wiki/TheTumultuousUnicornOfDarkness/CPU-X/gallery/screenshots/v5.0.1_CPU_light.png)
+![](https://raw.githubusercontent.com/wiki/TheTumultuousUnicornOfDarkness/CPU-X/gallery/screenshots/v5.0.1_CPU_dark.png)
 
 ***
 
@@ -21,7 +21,7 @@
 
 * CPU-X on ArchLinux x86_64, GTK 3.24 with Adwaita theme:
 
-![](screenshots/v5.0.1_Memory_light.png)
+![](https://raw.githubusercontent.com/wiki/TheTumultuousUnicornOfDarkness/CPU-X/gallery/screenshots/v5.0.1_Memory_light.png)
 
 ***
 
@@ -33,7 +33,7 @@
 
 * CPU-X on ArchLinux x86_64, GTK 3.24 with Adwaita theme:
 
-![](screenshots/v5.0.1_Graphics_light.png)
+![](https://raw.githubusercontent.com/wiki/TheTumultuousUnicornOfDarkness/CPU-X/gallery/screenshots/v5.0.1_Graphics_light.png)
 
 ***
 
