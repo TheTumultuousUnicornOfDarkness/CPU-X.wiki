@@ -1,12 +1,33 @@
 # Older versions of CPU-X
-* [Version 3.2](#version-32)
-* [Version 3.1](#version-31)
-* [Version 3.0](#version-30)
-* [Version 2.2](#version-22)
-* [Version 2.1](#version-21)
-* [Version 2.0](#version-20)
-* [Version 1.2](#version-12)
-* [Version 1.0](#version-10)
+- [Older versions of CPU-X](#older-versions-of-cpu-x)
+		- [Version 4.0](#version-40)
+		- [Version 3.2](#version-32)
+		- [Version 3.1](#version-31)
+		- [Version 3.0](#version-30)
+		- [Version 2.2](#version-22)
+		- [Version 2.1](#version-21)
+		- [Version 2.0](#version-20)
+		- [Version 1.2](#version-12)
+		- [Version 1.0](#version-10)
+
+***
+***
+
+### Version 4.4
+
+* CPU-X on ArchLinux x86_64, GTK 3.24 with Adwaita theme:
+
+![](https://user-images.githubusercontent.com/2873785/187079574-17df63d2-5dc7-48cb-a7c0-1513facb46f0.png)
+
+***
+***
+
+### Version 4.0
+
+* CPU-X on ArchLinux x86_64, GTK 3.24 with Adwaita theme:
+
+![](https://raw.githubusercontent.com/wiki/TheTumultuousUnicornOfDarkness/CPU-X/gallery/screenshots/v4.0.0_CPU_light.png)
+![](https://raw.githubusercontent.com/wiki/TheTumultuousUnicornOfDarkness/CPU-X/gallery/screenshots/v4.0.0_CPU_dark.png)
 
 ***
 ***
@@ -25,6 +46,7 @@
 * CPU-X on ArchLinux x86_64, GTK 3.20:
 
 ![](http://i.imgur.com/wiTeej3.png)
+![](http://i.imgur.com/LthbUOy.png)
 
 
 ***
