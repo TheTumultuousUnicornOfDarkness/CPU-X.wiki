@@ -12,6 +12,7 @@
 
 ## Useful pages
 * [Troubleshooting](troubleshooting)
+* [Daemon purpose](daemon-purpose)
 * [Tips and tricks](tips-and-tricks)
 
 ## Developers zone
