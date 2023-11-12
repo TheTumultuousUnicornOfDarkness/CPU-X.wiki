@@ -13,7 +13,9 @@ project(cpu-x
 )
 ```
 
-2. Update `ChangeLog.md` by adding a new section:
+2. Add `<release>` in `data/io.github.thetumultuousunicornofdarkness.cpu-x.appdata.xml` file.
+
+3. Update `ChangeLog.md` by adding a new section:
 ```
 ---
 
@@ -50,12 +52,12 @@ git log --graph --decorate --oneline --color --first-parent master $(git tag --n
 ```
 Refer to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) for **Types of changes**. Once done, remove empty sections.
 
-3. Commit and push changes:
+4. Commit and push changes:
 ```sh
 git commit -am "Release version X.X.Y"
 git tag vX.X.Y
 git push --atomic origin master vX.X.Y
 ```
 
-4. Wait until [AppImage Release](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/actions/workflows/appimage_release.yml) workflow exit with success. Then, go to [Releases](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/releases) and edit the **Draft**.  
+5. Wait until [AppImage Release](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/actions/workflows/appimage_release.yml) workflow exit with success. Then, go to [Releases](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/releases) and edit the **Draft**.  
 Fill release notes and publish the release.
