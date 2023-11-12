@@ -54,9 +54,10 @@ Refer to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) for **Types of
 
 4. Commit and push changes:
 ```sh
-git commit -am "Release version X.X.Y"
-git tag vX.X.Y
-git push --atomic origin master vX.X.Y
+echo -n "Enter version: " ; read VERSION
+git commit -am "Release version $VERSION"
+git tag v$VERSION
+git push --atomic origin master v$VERSION
 ```
 
 5. Wait until [AppImage Release](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/actions/workflows/appimage_release.yml) workflow exit with success. Then, go to [Releases](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/releases) and edit the **Draft**.  
