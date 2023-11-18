@@ -18,6 +18,7 @@
 ## Developers zone
 * [Contribute](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/CONTRIBUTING.md)
 * [CMake](cmake)
+* [Flatpak](flatpak)
 * [Release a version](release-a-version)
 
 ## Other pages

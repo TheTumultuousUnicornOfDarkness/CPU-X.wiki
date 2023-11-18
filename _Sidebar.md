@@ -8,9 +8,11 @@
   * [AppImage](appimage)
 * Useful pages
   * [Troubleshooting](troubleshooting)
+  * [Daemon purpose](daemon-purpose)
   * [Tips and tricks](tips-and-tricks)
 * Developers zone
   * [CMake](cmake)
+  * [Flatpak](flatpak)
   * [Release a version](release-a-version)
 * Other pages
   * [Release stats](release-stats)
