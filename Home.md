@@ -2,7 +2,7 @@
 
 ***
 
-## Take a look
+## Gallery
 * [Screenshots](screenshots)
 * [Screenshots (previous versions)](screenshots-(previous-versions))
 
