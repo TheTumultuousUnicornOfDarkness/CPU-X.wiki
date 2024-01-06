@@ -62,3 +62,9 @@ git push --atomic origin master v$VERSION
 
 5. Wait until [AppImage Release](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/actions/workflows/appimage_release.yml) workflow exit with success. Then, go to [Releases](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/releases) and edit the **Draft**.  
 Fill release notes and publish the release.
+
+6. Update AUR packages:
+  - [cpu-x](https://aur.archlinux.org/packages/cpu-x)
+  - [cpu-x-opencl](https://aur.archlinux.org/packages/cpu-x-opencl)
+
+7. Update Flatpak on [Flathub](https://github.com/flathub/io.github.thetumultuousunicornofdarkness.cpu-x).
