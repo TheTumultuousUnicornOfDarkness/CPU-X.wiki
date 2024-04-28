@@ -48,7 +48,7 @@ project(cpu-x
 Then, fill these sections. You can list all commits since last version by using a command like that:
 ```sh
 git switch master
-git log --graph --decorate --oneline --color --first-parent master $(git tag --no-contains continuous | tail -n1)..master | grep -Ev "Regen POT file|Update translation files|Translated using Weblate|Added translation using Weblate" | less
+git log --graph --decorate --oneline --color --first-parent master $(git describe --tags --abbrev=0) | grep -Ev "Regen POT file|Update translation files|Translated using Weblate|Added translation using Weblate" | less
 ```
 Refer to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) for **Types of changes**. Once done, remove empty sections.
 
