@@ -19,6 +19,7 @@ The `cpu-x-daemon` binary can do following actions:
   - motherboard information (manufacturer, model, revision)
   - BIOS information (brand, version, date, ROM size)
   - chipset information (vendor, model)
+  - memory information (vendor, model, capacity, speed...)
 - access PCI devices (FreeBSD only)  
   CPU-X tries to detect PCI devices (from `/dev/pci`) like:
   - chipset
