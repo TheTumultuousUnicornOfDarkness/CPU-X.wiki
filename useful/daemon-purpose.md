@@ -36,7 +36,7 @@ Daemon's source code (server side) is available here: https://github.com/TheTumu
 
 ## Client side
 
-The client can start the daemon by using the `pkexec` command. `pkexec` command prompts user's password. The PolKit action is [`com.github.thetumultuousunicornofdarkness.cpu-x-daemon`](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/data/com.github.thetumultuousunicornofdarkness.cpu-x-daemon.policy.in).
+The client can start the daemon by using the `pkexec` command. `pkexec` command prompts user's password. The PolKit action is [`io.github.thetumultuousunicornofdarkness.cpu-x-daemon`](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/data/io.github.thetumultuousunicornofdarkness.cpu-x-daemon.policy.in).
 
 Please note that a running **PolKit agent** is required to use `pkexec` command (you can refer distro-related documentation about PolKit, e.g. [Arch Linux](https://wiki.archlinux.org/title/Polkit) / [Gentoo](https://wiki.gentoo.org/wiki/Polkit) / [Ubuntu](https://doc.ubuntu-fr.org/policykit)).
 
