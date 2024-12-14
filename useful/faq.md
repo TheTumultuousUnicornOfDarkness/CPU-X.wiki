@@ -7,6 +7,7 @@
 	- [Why Compute Unit (CU) / Workgroup Processor (WGP) / Execution Unit (EU) / Streaming Multiprocessor (SM) are not reported in Graphics tab?](#why-compute-unit-cu--workgroup-processor-wgp--execution-unit-eu--streaming-multiprocessor-sm-are-not-reported-in-graphics-tab)
 	- [Why the package naming is not consistent?](#why-the-package-naming-is-not-consistent)
 	- [Why CPU multipliers are not accurate?](#why-cpu-multipliers-are-not-accurate)
+	- [Why AppImage version does not use system theme?](#why-appimage-version-does-not-use-system-theme)
 
 ***
 
@@ -37,3 +38,7 @@ In case of dmidecode, information is decoded from SMBIOS table, in Processor Inf
 
 By default, CPU multipliers are reported by libcpuid and read from CPU MSR (reading MSR requires privileges, so it requires the daemon). It may reports  non-boost values.  
 The scaling driver may use different values as minimum and maximum multipliers. You can use values provided by the kernel by setting the `CPUX_FORCE_CPU_FALLBACK=mult` environment variable. Please note bus clock value is required to compute multipliers; if bus clock is not reported by CPU-X, you can set it by setting the `CPUX_BCLK` environment variable (e.g. `CPUX_BCLK=100` for a 100MHz bus clock).
+
+## Why AppImage version does not use system theme?
+
+Read [#323](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/issues/323).
