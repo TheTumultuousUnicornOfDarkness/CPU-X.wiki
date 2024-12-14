@@ -11,6 +11,7 @@
 * [AppImage](appimage)
 
 ## Useful pages
+* [Frequently asked questions (FAQ)](faq)
 * [Troubleshooting](troubleshooting)
 * [Daemon purpose](daemon-purpose)
 * [Tips and tricks](tips-and-tricks)
