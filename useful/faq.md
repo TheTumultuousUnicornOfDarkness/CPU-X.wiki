@@ -1,6 +1,9 @@
 # Frequently asked questions (FAQ)
 
 - [Frequently asked questions (FAQ)](#frequently-asked-questions-faq)
+	- [Why CPU-X won't start?](#why-cpu-x-wont-start)
+	- [Why some labels are empty?](#why-some-labels-are-empty)
+	- [Why CPU usage is high?](#why-cpu-usage-is-high)
 	- [What is the "daemon"?](#what-is-the-daemon)
 	- [Why macOS is no more supported?](#why-macos-is-no-more-supported)
 	- [Why RAM timings are not reported?](#why-ram-timings-are-not-reported)
@@ -10,6 +13,22 @@
 	- [Why AppImage version does not use system theme?](#why-appimage-version-does-not-use-system-theme)
 
 ***
+
+## Why CPU-X won't start?
+
+* First of all, check binary permissions (do a `chmod 755 cpu-x` if they are wrong).
+* If this doesn't solve the problem, run CPU-X with `--verbose` argument, and read produced output in terminal. If you are confronted to a bug, please [open a new issue](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/issues/new/choose).
+
+## Why some labels are empty?
+
+* If you manually build CPU-X, check dependencies.
+* CPU-X needs **root** privileges to run fine. Opening CPU-X as regular user will lead of blank labels. You can start the **daemon** to avoid to run the UI as root user (on a graphical environment, use the `Start daemon` button; you can read [how to start the daemon without asking password](../tips-and-tricks#start-daemon-without-asking-password)).
+* If none of previous cases, your hardware is not recognized by a library.
+
+## Why CPU usage is high?
+
+* You can decrease refresh time with `--refresh` argument to avoid CPU-X high CPU usage.
+* If current tab is **Caches** or **Bench** (and a benchmark is running), this is a normal behavior.
 
 ## What is the "daemon"?
 
