@@ -1,9 +1,10 @@
 # Troubleshooting
 
-* [CPU-X won't start](#cpu-x-wont-start)
-* [A label is empty](#a-label-is-empty)
-* [High CPU usage](#high-cpu-usage)
-* [AppImage issues](#appImage-issues)
+- [Troubleshooting](#troubleshooting)
+	- [CPU-X won't start](#cpu-x-wont-start)
+	- [A label is empty](#a-label-is-empty)
+	- [High CPU usage](#high-cpu-usage)
+	- [AppImage issues](#appimage-issues)
 
 ***
 
@@ -27,4 +28,4 @@
 ***
 
 ## AppImage issues
-See [AppImage page](../install/appimage).
+See [AppImage page](../wiki/appimage).
