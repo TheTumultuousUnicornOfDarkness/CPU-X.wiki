@@ -49,4 +49,4 @@ Note: you can start the daemon without prompting a password (read [Start daemon 
 
 When the daemon is started (by using `--daemon` argument on `cpu-x` command line or by clicking the `Start daemon` button in the GUI), communication between processes is performed through inter processus communication (IPC). CPU-X uses an Unix domain socket.
 
-Notes: if the daemon is not started, some labels may be empty (read [A label is empty](troubleshooting#a-label-is-empty)).
+Notes: if the daemon is not started, some labels may be empty (read [Why some labels are empty?](../wiki/faq#why-some-labels-are-empty)).
