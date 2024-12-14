@@ -22,7 +22,7 @@
 ## Why some labels are empty?
 
 * If you manually build CPU-X, check dependencies.
-* CPU-X needs **root** privileges to run fine. Opening CPU-X as regular user will lead of blank labels. You can start the **daemon** to avoid to run the UI as root user (on a graphical environment, use the `Start daemon` button; you can read [how to start the daemon without asking password](../tips-and-tricks#start-daemon-without-asking-password)).
+* CPU-X needs **root** privileges to run fine. Opening CPU-X as regular user will lead of blank labels. You can start the **daemon** to avoid to run the UI as root user (on a graphical environment, use the `Start daemon` button; you can read [how to start the daemon without asking password](../wiki/tips-and-tricks#start-daemon-without-asking-password)).
 * If none of previous cases, your hardware is not recognized by a library.
 
 ## Why CPU usage is high?
