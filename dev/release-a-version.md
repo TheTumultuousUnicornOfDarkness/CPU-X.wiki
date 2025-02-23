@@ -64,7 +64,6 @@ git push --atomic origin master v$VERSION
 Fill release notes and publish the release.
 
 6. Update AUR packages:
-  - [cpu-x](https://aur.archlinux.org/packages/cpu-x)
   - [cpu-x-opencl](https://aur.archlinux.org/packages/cpu-x-opencl)
 
 7. Update Flatpak on [Flathub](https://github.com/flathub/io.github.thetumultuousunicornofdarkness.cpu-x).
