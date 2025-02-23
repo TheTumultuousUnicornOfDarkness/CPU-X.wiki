@@ -60,7 +60,7 @@ git tag v$VERSION
 git push --atomic origin master v$VERSION
 ```
 
-5. Wait until [AppImage Release](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/actions/workflows/appimage_release.yml) workflow exit with success. Then, go to [Releases](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/releases) and edit the **Draft**.  
+5. Wait until [AppImage Versioned](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/actions/workflows/appimage_versioned.yml) workflow exit with success. Then, go to [Releases](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/releases) and edit the **Draft**.  
 Fill release notes and publish the release.
 
 6. Update AUR packages:
