@@ -45,8 +45,7 @@ It would have been a feature that would have had its place in CPU-X, but this is
 
 ## Why Compute Unit (CU) / Workgroup Processor (WGP) / Execution Unit (EU) / Streaming Multiprocessor (SM) are not reported in Graphics tab?
 
-This information is provided by OpenCL library. OpenCL support was disabled by default since v4.5.3, read [#318](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/issues/318).  
-You can still enable OpenCL support by setting `-DWITH_OPENCL=1` during CMake invocation, but if CPU-X crashes during start-up, you will have to disable it again.
+This information is provided by OpenCL library, but OpenCL is known to crash on Linux (read [#318](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/issues/318)).
 
 ## Why the package naming is not consistent?
 
