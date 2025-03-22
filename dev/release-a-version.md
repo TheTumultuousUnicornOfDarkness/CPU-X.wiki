@@ -4,6 +4,9 @@ This page describes how to release a new version of CPU-X.
 
 CPU-X versioning is following [Semantic Versioning Specification (SemVer)](https://semver.org/). There is not really an API (excepted a command line interface), so **MAJOR** is bumped only if there are big changes.
 
+> [!TIP]
+> You can use the [`bump_cpu_x_version.sh`](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/scripts/bump_cpu_x_version.sh) script to release a new version.
+
 Assuming a bump from vX.X.X to vX.X.Y, do following steps:
 1. Open the `CMakeLists.txt` at the root directory, then update `VERSION` in `project()`:
 ```cmake
