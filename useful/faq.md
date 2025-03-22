@@ -11,6 +11,7 @@
 	- [Why the package naming is not consistent?](#why-the-package-naming-is-not-consistent)
 	- [Why CPU multipliers are not accurate?](#why-cpu-multipliers-are-not-accurate)
 	- [Why AppImage version does not use system theme?](#why-appimage-version-does-not-use-system-theme)
+	- [Why all CPU architectures are not supported?](#why-all-cpu-architectures-are-not-supported)
 
 ***
 
@@ -60,3 +61,10 @@ The scaling driver may use different values as minimum and maximum multipliers. 
 ## Why AppImage version does not use system theme?
 
 Read [#323](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/issues/323).
+
+## Why all CPU architectures are not supported?
+
+In [REAMDE.md](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X?tab=readme-ov-file#cpu-architectures), you can see that only some CPU ISA/architectures are supported.  
+This is because CPU-X relies on libcpuid, and [libcpuid only support a few CPU architectures](https://github.com/anrieff/libcpuid?tab=readme-ov-file#cpu-architectures). The main reason is because libcpuid uses assembly instructions to detect CPU:
+- x86: based on the `cpuid` instruction (e.g. [`exec_cpuid()`](https://github.com/anrieff/libcpuid/blob/ab2bb1e2a5eb9dfa80e39e3660b73522c8c92d23/libcpuid/asm-bits.c#L84))
+- ARM: based on the `mrc` and `mrs` instructions (e.g. [`cpuid_read_sysreg()` (cpuid kernel module)](https://github.com/anrieff/libcpuid/blob/ab2bb1e2a5eb9dfa80e39e3660b73522c8c92d23/drivers/arm/linux/cpuid.c#L51-L57) and [`cpu_exec_mrs()` (trapped instruction by kernel)](https://github.com/anrieff/libcpuid/blob/ab2bb1e2a5eb9dfa80e39e3660b73522c8c92d23/libcpuid/asm-bits.h#L70-L80))
