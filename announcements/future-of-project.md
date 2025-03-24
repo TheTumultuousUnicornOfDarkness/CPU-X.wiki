@@ -12,7 +12,7 @@ As you can see, I slowed down the development of this software:
 - 2 releases in 2020
 - 2 releases in 2021
 
-To bo honest, I lost interest in developing this software, and I do not plan to make major changes in the future.  
+To be honest, I lost interest in developing this software, and I do not plan to make major changes in the future.  
 It bores me to develop new features, and I do not want to keep doing it anymore.  
 I work on my free time, but I have changed during these years and I want to do something else now.
 
@@ -28,3 +28,6 @@ Thanks to all contributors for your awesome work on this project.
 
 Sincerely yours,  
 The Tumultuous Unicorn Of Darkness
+
+
+EDIT (2025-03-24): After a lot of hard work to rewrite this software from C to C++ (v5.0.0), then support ARM CPUs (v5.1.0), I am still bored by this project. Editing the UI with Glade is still painful. Still no plan about GTK 4, I am not hyped by it.
