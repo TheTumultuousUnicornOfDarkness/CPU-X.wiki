@@ -23,6 +23,6 @@ FUSE is not longer required (#384).
 If no authentication agent is available on your system, `pkexec` will fail
 
 Two solutions:
-1. start AppImage as root
-or
+1. start AppImage as root  
+**or**
 2. start an authentication agent (example: https://wiki.archlinux.org/index.php/Polkit#Installation)
