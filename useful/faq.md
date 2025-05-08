@@ -58,9 +58,9 @@ In case of dmidecode, information is decoded from SMBIOS table, in Processor Inf
 By default, CPU multipliers are reported by libcpuid and read from CPU MSR (reading MSR requires privileges, so it requires the daemon). It may reports  non-boost values.  
 The scaling driver may use different values as minimum and maximum multipliers. You can use values provided by the kernel by setting the `CPUX_FORCE_CPU_FALLBACK=mult` environment variable. Please note bus clock value is required to compute multipliers; if bus clock is not reported by CPU-X, you can set it by setting the `CPUX_BCLK` environment variable (e.g. `CPUX_BCLK=100` for a 100MHz bus clock).
 
-## Why AppImage version does not use system theme?
+## Why CPU voltage is different than lm_sensors?
 
-Read [#323](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/issues/323).
+That is because the CPU-X daemon read the CPU voltage from CPUs MSRs, refer to [#381](https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/issues/381) for more details.
 
 ## Why all CPU architectures are not supported?
 
