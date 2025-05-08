@@ -11,7 +11,7 @@
 * The term "fallback mode" is used for alternative functions, e.g. when a function cannot gather a data, another function (called "fallback") is used to retry to gather this data.
 * Some of these fallback functions avoid empty labels if CPU-X is run as regular user, but a fallback function can fail too.
 
-You can force the "fallback mode" by setting the `CPUX_FORCE_CPU_FALLBACK` environment variable (refer to the help, i.e. `cpu-x -h | grep CPUX_FORCE_CPU_FALLBACK).
+You can force the "fallback mode" by setting the `CPUX_FORCE_CPU_FALLBACK` environment variable (refer to the help, i.e. `cpu-x -h | grep CPUX_FORCE_CPU_FALLBACK`).
 
 ***
 
