@@ -32,7 +32,7 @@ The `cpu-x-daemon` binary can do following actions:
   - MSR module
   - sensors module
 
-Daemon's source code (server side) is available here: https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/src/daemon_server.cpp
+Daemon's source code (server side) is available here: https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/src/daemon/server.cpp
 
 ## Client side
 
@@ -41,7 +41,7 @@ The client can start the daemon by using the `pkexec` command. `pkexec` command 
 Please note that a running **PolKit agent** is required to use `pkexec` command (you can refer distro-related documentation about PolKit, e.g. [Arch Linux](https://wiki.archlinux.org/title/Polkit) / [Gentoo](https://wiki.gentoo.org/wiki/Polkit) / [Ubuntu](https://doc.ubuntu-fr.org/policykit)).
 
 
-Daemon's source code (client side) is available here: https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/src/daemon_client.cpp
+Daemon's source code (client side) is available here: https://github.com/TheTumultuousUnicornOfDarkness/CPU-X/blob/master/src/daemon/client.cpp
 
 Note: you can start the daemon without prompting a password (read [Start daemon without asking password](tips-and-tricks#start-daemon-without-asking-password)).
 
